@@ -21,6 +21,8 @@ export async function generateMetadata({
   return { title: product.name[locale] ?? product.name.en };
 }
 
+export const dynamic = 'force-dynamic';
+
 export default async function ProductPage({
   params,
 }: {

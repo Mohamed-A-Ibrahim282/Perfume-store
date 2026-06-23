@@ -8,6 +8,8 @@ import { Container } from '@/components/ui/Container';
 
 export const metadata: Metadata = { title: 'Brands' };
 
+export const dynamic = 'force-dynamic';
+
 export default async function BrandsPage({
   params,
 }: {

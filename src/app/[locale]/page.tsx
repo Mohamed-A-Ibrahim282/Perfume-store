@@ -16,6 +16,8 @@ import { ProductCard } from '@/components/product/ProductCard';
 import { BottleVisual } from '@/components/product/BottleVisual';
 import { NewsletterForm } from '@/components/home/NewsletterForm';
 
+export const dynamic = 'force-dynamic';
+
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: raw } = await params;
   const locale: Locale = isLocale(raw) ? raw : 'ar';

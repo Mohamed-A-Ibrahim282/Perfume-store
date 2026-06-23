@@ -15,6 +15,6 @@ export function middleware(req: NextRequest) {
 }
 
 export const config = {
-  // Run on everything except api, next internals and files with an extension
-  matcher: ['/((?!api|_next|.*\\..*).*)'],
+  // Run on everything except api, admin, next internals and files with an extension
+  matcher: ['/((?!api|admin|_next|.*\\..*).*)'],
 };

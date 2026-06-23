@@ -7,6 +7,8 @@ import { ProductsBrowser } from '@/components/product/ProductsBrowser';
 
 export const metadata: Metadata = { title: 'Shop' };
 
+export const dynamic = 'force-dynamic';
+
 export default async function ProductsPage({
   params,
   searchParams,
