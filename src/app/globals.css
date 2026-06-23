@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: var(--font-playfair);
+  --font-body: var(--font-manrope);
+}
+
+[lang='ar'] {
+  --font-display: var(--font-cairo);
+  --font-body: var(--font-cairo);
+}
+
+@layer base {
+  body {
+    @apply bg-ivory text-ink font-sans antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+  ::selection {
+    @apply bg-gold/25 text-ink;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-gold ring-offset-2 ring-offset-ivory;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-container px-5 sm:px-8;
+  }
+  .eyebrow {
+    @apply text-[0.7rem] font-sans font-semibold uppercase tracking-[0.28em] text-gold;
+  }
+  /* Primary CTA — sharp black on ivory, turns gold on hover */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-medium text-ivory transition-colors hover:bg-gold hover:text-ink disabled:opacity-60;
+  }
+  /* Secondary — outlined */
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink/20 px-6 py-3 text-sm font-medium text-ink transition-colors hover:border-ink hover:bg-ink hover:text-ivory;
+  }
+  .link-underline {
+    @apply relative inline-flex items-center gap-1 text-sm font-medium text-ink transition-colors hover:text-gold;
+  }
+  /* Elevated surface used for cards & panels */
+  .surface {
+    @apply rounded-2xl border border-line bg-white;
+  }
+  /* Form field on light */
+  .field {
+    @apply h-12 w-full rounded-xl border border-line bg-white px-4 text-sm text-ink placeholder:text-muted/70 focus:border-gold;
+  }
+}
+
+/* Flip directional icons in RTL */
+[dir='rtl'] .rtl-flip {
+  transform: scaleX(-1);
+}
+
+/* Thin gold rule used under section eyebrows */
+.gold-rule::after {
+  content: '';
+  display: block;
+  width: 2.5rem;
+  height: 1px;
+  margin-top: 0.75rem;
+  background: linear-gradient(90deg, #A9842B, transparent);
+}
+
+[dir='rtl'] .gold-rule::after {
+  background: linear-gradient(270deg, #A9842B, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

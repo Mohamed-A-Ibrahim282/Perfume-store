@@ -1,0 +1,4619 @@
+{
+  "generatedAt": "2026-06-23T09:44:48.947Z",
+  "products": [
+    {
+      "id": "Blend-Oud-Gold-Oud",
+      "slug": "blend-oud-gold-oud",
+      "name": {
+        "ar": "Blend Oud Gold Oud",
+        "en": "Blend Oud Gold Oud"
+      },
+      "description": {
+        "ar": "Blend Oud Gold Oud من Blend Oud — عود بنوتات مميزة.",
+        "en": "Blend Oud Gold Oud by Blend Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "blend-oud",
+      "categoryId": "oud",
+      "price": 4850,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 5,
+      "images": [
+        "https://cdn.fragella.com/images/blend-oud-gold-oud.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Lemon",
+          "Bergamot",
+          "Lime"
+        ],
+        "heart": [
+          "Fig",
+          "Ylang-Ylang",
+          "Rose",
+          "Jasmine"
+        ],
+        "base": [
+          "Patchouli",
+          "Agarwood (Oud)",
+          "Birch",
+          "Cinnamon"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#7C8AA0",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 99
+    },
+    {
+      "id": "oud-dhul-kifl-organic-oud-ensar-oud-unisex",
+      "slug": "oud-dhul-kifl-organic-oud-ensar-oud-unisex",
+      "name": {
+        "ar": "Oud Dhul Kifl Organic Oud unisex",
+        "en": "Oud Dhul Kifl Organic Oud unisex"
+      },
+      "description": {
+        "ar": "Oud Dhul Kifl Organic Oud unisex من Ensar Oud — عود بنوتات مميزة.",
+        "en": "Oud Dhul Kifl Organic Oud unisex by Ensar Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "ensar-oud",
+      "categoryId": "oud",
+      "price": 1750,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 5,
+      "images": [
+        "https://cdn.fragella.com/images/oud-dhul-kifl-organic-oud-ensar-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Cherry",
+          "Fruits",
+          "Herbal Notes"
+        ],
+        "heart": [
+          "Powdery Notes",
+          "Tobacco"
+        ],
+        "base": [
+          "Agarwood (Oud)",
+          "Honey",
+          "Resin",
+          "Molasses",
+          "Incense"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#9C5B3B",
+      "isFeatured": false,
+      "isNew": true,
+      "rating": 4,
+      "reviewsCount": 267
+    },
+    {
+      "id": "saffron-oud-arabian-oud-unisex",
+      "slug": "saffron-oud-arabian-oud-unisex",
+      "name": {
+        "ar": "Saffron Oud unisex",
+        "en": "Saffron Oud unisex"
+      },
+      "description": {
+        "ar": "Saffron Oud unisex من Arabian Oud — عود بنوتات مميزة.",
+        "en": "Saffron Oud unisex by Arabian Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "arabian-oud",
+      "categoryId": "oud",
+      "price": 4900,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 16,
+      "images": [
+        "https://cdn.fragella.com/images/saffron-oud-arabian-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "jackfruit",
+          "raspberry bloom",
+          "spruce",
+          "star jasmine",
+          "tobacco"
+        ],
+        "heart": [
+          "amber",
+          "bitter orange",
+          "cedar",
+          "madagascar vanilla",
+          "yuzu"
+        ],
+        "base": [
+          "damask rose",
+          "freesia",
+          "lily",
+          "lotus",
+          "rose"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#5A3E2B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 110
+    },
+    {
+      "id": "oud-limited-amber-oud-unisex",
+      "slug": "oud-limited-amber-oud-unisex",
+      "name": {
+        "ar": "OUD LIMITED unisex",
+        "en": "OUD LIMITED unisex"
+      },
+      "description": {
+        "ar": "OUD LIMITED unisex من Amber Oud — عود بنوتات مميزة.",
+        "en": "OUD LIMITED unisex by Amber Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "amber-oud",
+      "categoryId": "oud",
+      "price": 4700,
+      "salePrice": 3750,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 2,
+      "images": [
+        "https://cdn.fragella.com/images/oud-limited-amber-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "Parfum",
+      "notes": {
+        "top": [
+          "jasmine sambac",
+          "rose",
+          "spices",
+          "taif rose",
+          "white rose"
+        ],
+        "heart": [
+          "amber",
+          "cedar",
+          "civet",
+          "laotian oud",
+          "musk"
+        ],
+        "base": [
+          "dark woodsy notes",
+          "musk",
+          "natural vanilla",
+          "oud",
+          "thailand oud"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#B08D57",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 236
+    },
+    {
+      "id": "oud-yusuf-ensar-oud-unisex",
+      "slug": "oud-yusuf-ensar-oud-unisex",
+      "name": {
+        "ar": "Oud Yusuf unisex",
+        "en": "Oud Yusuf unisex"
+      },
+      "description": {
+        "ar": "Oud Yusuf unisex من Ensar Oud — عود بنوتات مميزة.",
+        "en": "Oud Yusuf unisex by Ensar Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "ensar-oud",
+      "categoryId": "oud",
+      "price": 4500,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 24,
+      "images": [
+        "https://cdn.fragella.com/images/oud-yusuf-ensar-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Lily",
+          "Lilac"
+        ],
+        "heart": [
+          "Rose",
+          "Orris",
+          "Violet Leaf"
+        ],
+        "base": [
+          "Agarwood (Oud)",
+          "Vanilla"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#9A6A8B",
+      "isFeatured": false,
+      "isNew": true,
+      "rating": 4.3,
+      "reviewsCount": 202
+    },
+    {
+      "id": "rare-oud-arabian-oud-unisex",
+      "slug": "rare-oud-arabian-oud-unisex",
+      "name": {
+        "ar": "Rare Oud unisex",
+        "en": "Rare Oud unisex"
+      },
+      "description": {
+        "ar": "Rare Oud unisex من Arabian Oud — عود بنوتات مميزة.",
+        "en": "Rare Oud unisex by Arabian Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "arabian-oud",
+      "categoryId": "oud",
+      "price": 5650,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 23,
+      "images": [
+        "https://cdn.fragella.com/images/rare-oud-arabian-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "gurjan balsam"
+        ],
+        "heart": [
+          "laotian oud",
+          "oud",
+          "sandalwood",
+          "vetiver",
+          "virginian cedar"
+        ],
+        "base": [
+          "cedar",
+          "guaiac wood",
+          "leatherwood",
+          "lotus",
+          "oud"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#8A7E6A",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4.2,
+      "reviewsCount": 285
+    },
+    {
+      "id": "monsieur-oud-ensar-oud-unisex",
+      "slug": "monsieur-oud-ensar-oud-unisex",
+      "name": {
+        "ar": "Monsieur Oud unisex",
+        "en": "Monsieur Oud unisex"
+      },
+      "description": {
+        "ar": "Monsieur Oud unisex من Ensar Oud — عود بنوتات مميزة.",
+        "en": "Monsieur Oud unisex by Ensar Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "ensar-oud",
+      "categoryId": "oud",
+      "price": 2700,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 28,
+      "images": [
+        "https://cdn.fragella.com/images/monsieur-oud-ensar-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Yuzu",
+          "Civet",
+          "Bergamot",
+          "Petitgrain",
+          "Brazilian Rosewood"
+        ],
+        "heart": [
+          "Frangipani",
+          "Jasmine",
+          "Osmanthus",
+          "Orange Blossom",
+          "Boronia"
+        ],
+        "base": [
+          "Agarwood (Oud)",
+          "Sandalwood",
+          "Aloe Vera"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#9A6A8B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4.1,
+      "reviewsCount": 206
+    },
+    {
+      "id": "oud-mood-oud-elite-unisex",
+      "slug": "oud-mood-oud-elite-unisex",
+      "name": {
+        "ar": "Oud Mood unisex",
+        "en": "Oud Mood unisex"
+      },
+      "description": {
+        "ar": "Oud Mood unisex من Oud Elite — عود بنوتات مميزة.",
+        "en": "Oud Mood unisex by Oud Elite — a oud fragrance with a distinctive character."
+      },
+      "brandId": "oud-elite",
+      "categoryId": "oud",
+      "price": 1750,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 17,
+      "images": [
+        "https://cdn.fragella.com/images/oud-mood-oud-elite-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "broom",
+          "buchu or agathosma",
+          "guaiac wood",
+          "spruce",
+          "toffee"
+        ],
+        "heart": [
+          "amber",
+          "cilantro",
+          "labdanum",
+          "mushroom",
+          "syrup"
+        ],
+        "base": [
+          "georgywood",
+          "hyacinth",
+          "mushroom",
+          "musk",
+          "rosemary"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#9C5B3B",
+      "isFeatured": false,
+      "isNew": true,
+      "rating": 4,
+      "reviewsCount": 167
+    },
+    {
+      "id": "american-oud-ensar-oud-unisex",
+      "slug": "american-oud-ensar-oud-unisex",
+      "name": {
+        "ar": "American Oud unisex",
+        "en": "American Oud unisex"
+      },
+      "description": {
+        "ar": "American Oud unisex من Ensar Oud — عود بنوتات مميزة.",
+        "en": "American Oud unisex by Ensar Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "ensar-oud",
+      "categoryId": "oud",
+      "price": 5100,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 0,
+      "images": [
+        "https://cdn.fragella.com/images/american-oud-ensar-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "birch",
+          "incense",
+          "leather",
+          "orange blossom",
+          "saffron"
+        ],
+        "heart": [
+          "birch",
+          "castoreum",
+          "indian oud",
+          "oud",
+          "tobacco"
+        ],
+        "base": [
+          "birch",
+          "leather",
+          "mimosa",
+          "oud",
+          "white oud"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#9A6A8B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4.1,
+      "reviewsCount": 214
+    },
+    {
+      "id": "Blend-Oud-Oud-Al-Emarat",
+      "slug": "blend-oud-oud-al-emarat",
+      "name": {
+        "ar": "Blend Oud Oud Al Emarat",
+        "en": "Blend Oud Oud Al Emarat"
+      },
+      "description": {
+        "ar": "Blend Oud Oud Al Emarat من Blend Oud — عود بنوتات مميزة.",
+        "en": "Blend Oud Oud Al Emarat by Blend Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "blend-oud",
+      "categoryId": "oud",
+      "price": 3350,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 15,
+      "images": [
+        "https://cdn.fragella.com/images/blend-oud-oud-al-emarat.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Cardamom",
+          "Palisander Rosewood",
+          "Pepper"
+        ],
+        "heart": [
+          "Agarwood (Oud)",
+          "Vetiver",
+          "Sandalwood"
+        ],
+        "base": [
+          "Tonka Bean",
+          "Amber",
+          "Vanilla"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#B57B6E",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4.1,
+      "reviewsCount": 249
+    },
+    {
+      "id": "boleyn-tudor-rose-juliet-rose-unisex",
+      "slug": "boleyn-tudor-rose-juliet-rose-unisex",
+      "name": {
+        "ar": "Boleyn Tudor Rose unisex",
+        "en": "Boleyn Tudor Rose unisex"
+      },
+      "description": {
+        "ar": "Boleyn Tudor Rose unisex من Juliet Rose — زهري بنوتات مميزة.",
+        "en": "Boleyn Tudor Rose unisex by Juliet Rose — a floral fragrance with a distinctive character."
+      },
+      "brandId": "juliet-rose",
+      "categoryId": "floral",
+      "price": 3300,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 0,
+      "images": [
+        "https://cdn.fragella.com/images/boleyn-tudor-rose-juliet-rose-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Rose",
+          "Moroccan Rose",
+          "Bulgarian Rose",
+          "Damask Rose",
+          "Black Pepper"
+        ],
+        "heart": [
+          "Orange",
+          "Clove",
+          "Spicy Notes",
+          "Bay Leaf",
+          "Carnation"
+        ],
+        "base": [
+          "Cedar",
+          "Frankincense",
+          "Amber",
+          "Nutmeg",
+          "Vanilla"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#9A6A8B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 178
+    },
+    {
+      "id": "black-rose-musk-juliet-rose-unisex",
+      "slug": "black-rose-musk-juliet-rose-unisex",
+      "name": {
+        "ar": "Black Rose Musk unisex",
+        "en": "Black Rose Musk unisex"
+      },
+      "description": {
+        "ar": "Black Rose Musk unisex من Juliet Rose — عود بنوتات مميزة.",
+        "en": "Black Rose Musk unisex by Juliet Rose — a oud fragrance with a distinctive character."
+      },
+      "brandId": "juliet-rose",
+      "categoryId": "oud",
+      "price": 2100,
+      "salePrice": 1700,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 6,
+      "images": [
+        "https://cdn.fragella.com/images/black-rose-musk-juliet-rose-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Damask Rose",
+          "Moroccan Rose",
+          "Rose Geranium",
+          "Violet",
+          "Lily"
+        ],
+        "heart": [
+          "Leather",
+          "cannabis",
+          "Rose",
+          "Powdery Notes",
+          "Hyacinth"
+        ],
+        "base": [
+          "Black Musk",
+          "Oud",
+          "Cedar",
+          "Tonka",
+          "Frankincense"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#6B4A2E",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 44
+    },
+    {
+      "id": "pistachio-almond-rose-juliet-rose-unisex",
+      "slug": "pistachio-almond-rose-juliet-rose-unisex",
+      "name": {
+        "ar": "Pistachio Almond Rose unisex",
+        "en": "Pistachio Almond Rose unisex"
+      },
+      "description": {
+        "ar": "Pistachio Almond Rose unisex من Juliet Rose — زهري بنوتات مميزة.",
+        "en": "Pistachio Almond Rose unisex by Juliet Rose — a floral fragrance with a distinctive character."
+      },
+      "brandId": "juliet-rose",
+      "categoryId": "floral",
+      "price": 3500,
+      "salePrice": 2800,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 26,
+      "images": [
+        "https://cdn.fragella.com/images/pistachio-almond-rose-juliet-rose-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "almond",
+          "floral notes",
+          "hazelnut",
+          "rose water",
+          "walnut"
+        ],
+        "heart": [
+          "hazelnut",
+          "pistachio",
+          "raspberry",
+          "rose",
+          "sour cherry"
+        ],
+        "base": [
+          "almond milk",
+          "cashmere wood",
+          "grass",
+          "sandalwood",
+          "woody notes"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#B08D57",
+      "isFeatured": false,
+      "isNew": true,
+      "rating": 4,
+      "reviewsCount": 92
+    },
+    {
+      "id": "red-rose-golden-rose-for-women",
+      "slug": "red-rose-golden-rose-for-women",
+      "name": {
+        "ar": "Red Rose for women",
+        "en": "Red Rose for women"
+      },
+      "description": {
+        "ar": "Red Rose for women من Golden Rose — زهري بنوتات مميزة.",
+        "en": "Red Rose for women by Golden Rose — a floral fragrance with a distinctive character."
+      },
+      "brandId": "golden-rose",
+      "categoryId": "floral",
+      "price": 4050,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 21,
+      "images": [
+        "https://cdn.fragella.com/images/red-rose-golden-rose-for-women.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Black Currant",
+          "Mandarin Orange",
+          "Davana"
+        ],
+        "heart": [
+          "Jasmine",
+          "Peach",
+          "Rose"
+        ],
+        "base": [
+          "Vetiver",
+          "Musk",
+          "Patchouli"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#3E5C57",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.8,
+      "reviewsCount": 283
+    },
+    {
+      "id": "vigilante-st-rose-unisex",
+      "slug": "vigilante-st-rose-unisex",
+      "name": {
+        "ar": "Vigilante ST. Rose unisex",
+        "en": "Vigilante ST. Rose unisex"
+      },
+      "description": {
+        "ar": "Vigilante ST. Rose unisex من ST. Rose — منعش بنوتات مميزة.",
+        "en": "Vigilante ST. Rose unisex by ST. Rose — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "st-rose",
+      "categoryId": "fresh",
+      "price": 5650,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 23,
+      "images": [
+        "https://cdn.fragella.com/images/vigilante-st.-rose-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Cypress",
+          "Bergamot"
+        ],
+        "heart": [
+          "Ylang-Ylang",
+          "Jasmine",
+          "Rose"
+        ],
+        "base": [
+          "Sandalwood",
+          "Atlas Cedar",
+          "Labdanum",
+          "Patchouli"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#8A7E6A",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4.1,
+      "reviewsCount": 145
+    },
+    {
+      "id": "fog-henry-rose-unisex",
+      "slug": "fog-henry-rose-unisex",
+      "name": {
+        "ar": "Fog unisex",
+        "en": "Fog unisex"
+      },
+      "description": {
+        "ar": "Fog unisex من Henry Rose — منعش بنوتات مميزة.",
+        "en": "Fog unisex by Henry Rose — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "henry-rose",
+      "categoryId": "fresh",
+      "price": 1650,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 7,
+      "images": [
+        "https://cdn.fragella.com/images/fog-henry-rose-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "angelica",
+          "bergamot",
+          "sea water",
+          "tonka bean",
+          "vetiver"
+        ],
+        "heart": [
+          "amber",
+          "cedar",
+          "haitian vetiver",
+          "java vetiver oil",
+          "vetiver"
+        ],
+        "base": [
+          "musk"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#4A3320",
+      "isFeatured": true,
+      "isNew": false,
+      "rating": 4.7,
+      "reviewsCount": 45
+    },
+    {
+      "id": "char-henry-rose-unisex",
+      "slug": "char-henry-rose-unisex",
+      "name": {
+        "ar": "Char unisex",
+        "en": "Char unisex"
+      },
+      "description": {
+        "ar": "Char unisex من Henry Rose — زهري بنوتات مميزة.",
+        "en": "Char unisex by Henry Rose — a floral fragrance with a distinctive character."
+      },
+      "brandId": "henry-rose",
+      "categoryId": "floral",
+      "price": 4550,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 29,
+      "images": [
+        "https://cdn.fragella.com/images/char-henry-rose-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Tonka Bean",
+          "African Ginger",
+          "Labdanum"
+        ],
+        "heart": [
+          "African Orange Flower",
+          "Indonesian Patchouli Leaf"
+        ],
+        "base": [
+          "Haitian Vetiver"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#7C8AA0",
+      "isFeatured": true,
+      "isNew": false,
+      "rating": 4.5,
+      "reviewsCount": 263
+    },
+    {
+      "id": "smyth-henry-rose-unisex",
+      "slug": "smyth-henry-rose-unisex",
+      "name": {
+        "ar": "Smyth unisex",
+        "en": "Smyth unisex"
+      },
+      "description": {
+        "ar": "Smyth unisex من Henry Rose — زهري بنوتات مميزة.",
+        "en": "Smyth unisex by Henry Rose — a floral fragrance with a distinctive character."
+      },
+      "brandId": "henry-rose",
+      "categoryId": "floral",
+      "price": 5500,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 16,
+      "images": [
+        "https://cdn.fragella.com/images/smyth-henry-rose-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Green Apple",
+          "Watery Notes",
+          "Melon",
+          "Sorbet",
+          "Pineapple"
+        ],
+        "heart": [
+          "Star Jasmine",
+          "Apricot",
+          "White Tea"
+        ],
+        "base": [
+          "Iso E Super",
+          "Musk",
+          "White Woods",
+          "Sandalwood"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#5A3E2B",
+      "isFeatured": false,
+      "isNew": true,
+      "rating": 4,
+      "reviewsCount": 222
+    },
+    {
+      "id": "menace-henry-rose-unisex",
+      "slug": "menace-henry-rose-unisex",
+      "name": {
+        "ar": "Menace unisex",
+        "en": "Menace unisex"
+      },
+      "description": {
+        "ar": "Menace unisex من Henry Rose — منعش بنوتات مميزة.",
+        "en": "Menace unisex by Henry Rose — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "henry-rose",
+      "categoryId": "fresh",
+      "price": 1500,
+      "salePrice": 1200,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 0,
+      "images": [
+        "https://cdn.fragella.com/images/menace-henry-rose-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Lime",
+          "Mastic or Lentisque",
+          "Tangerine"
+        ],
+        "heart": [
+          "Marine notes",
+          "Cypress"
+        ],
+        "base": [
+          "Musk",
+          "Virginia Cedar",
+          "Patchouli"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#6B4A2E",
+      "isFeatured": false,
+      "isNew": true,
+      "rating": 3.8,
+      "reviewsCount": 192
+    },
+    {
+      "id": "torn-henry-rose-unisex",
+      "slug": "torn-henry-rose-unisex",
+      "name": {
+        "ar": "Torn unisex",
+        "en": "Torn unisex"
+      },
+      "description": {
+        "ar": "Torn unisex من Henry Rose — منعش بنوتات مميزة.",
+        "en": "Torn unisex by Henry Rose — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "henry-rose",
+      "categoryId": "fresh",
+      "price": 5400,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 20,
+      "images": [
+        "https://cdn.fragella.com/images/torn-henry-rose-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "muguet",
+          "neroli",
+          "rosemary",
+          "tonka bean",
+          "vanilla"
+        ],
+        "heart": [
+          "cypress",
+          "indonesian patchouli leaf",
+          "madagascar vanilla",
+          "moss",
+          "tonka bean"
+        ],
+        "base": [
+          "oakmoss",
+          "orris",
+          "sandalwood",
+          "vanilla",
+          "vetiver"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#9A6A8B",
+      "isFeatured": true,
+      "isNew": false,
+      "rating": 4.4,
+      "reviewsCount": 170
+    },
+    {
+      "id": "elixir-amber-oud-unisex",
+      "slug": "elixir-amber-oud-unisex",
+      "name": {
+        "ar": "Elixir unisex",
+        "en": "Elixir unisex"
+      },
+      "description": {
+        "ar": "Elixir unisex من Amber Oud — عود بنوتات مميزة.",
+        "en": "Elixir unisex by Amber Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "amber-oud",
+      "categoryId": "oud",
+      "price": 4600,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 28,
+      "images": [
+        "https://cdn.fragella.com/images/elixir-amber-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "mandarin orange",
+          "saffron",
+          "sandalwood",
+          "spices",
+          "woody notes"
+        ],
+        "heart": [
+          "bulgarian rose",
+          "oud",
+          "patchouli",
+          "sandalwood",
+          "vetiver"
+        ],
+        "base": [
+          "natural vanilla"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#5A3E2B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.9,
+      "reviewsCount": 234
+    },
+    {
+      "id": "sillage-amber-oud-unisex",
+      "slug": "sillage-amber-oud-unisex",
+      "name": {
+        "ar": "Sillage unisex",
+        "en": "Sillage unisex"
+      },
+      "description": {
+        "ar": "Sillage unisex من Amber Oud — زهري بنوتات مميزة.",
+        "en": "Sillage unisex by Amber Oud — a floral fragrance with a distinctive character."
+      },
+      "brandId": "amber-oud",
+      "categoryId": "floral",
+      "price": 4600,
+      "salePrice": 3700,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 6,
+      "images": [
+        "https://cdn.fragella.com/images/sillage-amber-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Ylang-Ylang",
+          "Violet"
+        ],
+        "heart": [
+          "Amber",
+          "Incense",
+          "Labdanum"
+        ],
+        "base": [
+          "Musk",
+          "Cedar",
+          "Vetiver"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#7E8B6A",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 184
+    },
+    {
+      "id": "soul-amber-oud-unisex",
+      "slug": "soul-amber-oud-unisex",
+      "name": {
+        "ar": "Soul unisex",
+        "en": "Soul unisex"
+      },
+      "description": {
+        "ar": "Soul unisex من Amber Oud — عود بنوتات مميزة.",
+        "en": "Soul unisex by Amber Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "amber-oud",
+      "categoryId": "oud",
+      "price": 5500,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 16,
+      "images": [
+        "https://cdn.fragella.com/images/soul-amber-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Citruses",
+          "Yuzu",
+          "Cardamom",
+          "Bergamot"
+        ],
+        "heart": [
+          "Rose Geranium",
+          "Rose"
+        ],
+        "base": [
+          "Agarwood (Oud)",
+          "Vanilla",
+          "Tolu Balsam",
+          "Amber",
+          "Musk"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#5A3E2B",
+      "isFeatured": false,
+      "isNew": true,
+      "rating": 3.9,
+      "reviewsCount": 222
+    },
+    {
+      "id": "onyx-amber-oud-unisex",
+      "slug": "onyx-amber-oud-unisex",
+      "name": {
+        "ar": "Onyx unisex",
+        "en": "Onyx unisex"
+      },
+      "description": {
+        "ar": "Onyx unisex من Amber Oud — عود بنوتات مميزة.",
+        "en": "Onyx unisex by Amber Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "amber-oud",
+      "categoryId": "oud",
+      "price": 2550,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 5,
+      "images": [
+        "https://cdn.fragella.com/images/onyx-amber-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "broom",
+          "buchu or agathosma",
+          "guaiac wood",
+          "spruce",
+          "toffee"
+        ],
+        "heart": [
+          "cardamom",
+          "cilantro",
+          "patchouli",
+          "rose geranium",
+          "vetiver"
+        ],
+        "base": [
+          "natural vanilla"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#3E5C57",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 43
+    },
+    {
+      "id": "dusk-amber-oud-unisex",
+      "slug": "dusk-amber-oud-unisex",
+      "name": {
+        "ar": "Dusk unisex",
+        "en": "Dusk unisex"
+      },
+      "description": {
+        "ar": "Dusk unisex من Amber Oud — عود بنوتات مميزة.",
+        "en": "Dusk unisex by Amber Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "amber-oud",
+      "categoryId": "oud",
+      "price": 2600,
+      "salePrice": 2100,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 18,
+      "images": [
+        "https://cdn.fragella.com/images/dusk-amber-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Bergamot",
+          "Pink Pepper"
+        ],
+        "heart": [
+          "Cardamom",
+          "Floral Notes",
+          "Leather"
+        ],
+        "base": [
+          "Agarwood (Oud)",
+          "Cedar",
+          "Vetiver"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#B08D57",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 224
+    },
+    {
+      "id": "snow-musk-amber-oud-unisex",
+      "slug": "snow-musk-amber-oud-unisex",
+      "name": {
+        "ar": "Snow Musk unisex",
+        "en": "Snow Musk unisex"
+      },
+      "description": {
+        "ar": "Snow Musk unisex من Amber Oud — زهري بنوتات مميزة.",
+        "en": "Snow Musk unisex by Amber Oud — a floral fragrance with a distinctive character."
+      },
+      "brandId": "amber-oud",
+      "categoryId": "floral",
+      "price": 1850,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 9,
+      "images": [
+        "https://cdn.fragella.com/images/snow-musk-amber-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Peach Blossom"
+        ],
+        "heart": [
+          "Lily",
+          "Rose"
+        ],
+        "base": [
+          "White Musk"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#7C8AA0",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4.1,
+      "reviewsCount": 159
+    },
+    {
+      "id": "noble-oak-amber-oud-unisex",
+      "slug": "noble-oak-amber-oud-unisex",
+      "name": {
+        "ar": "Noble oak unisex",
+        "en": "Noble oak unisex"
+      },
+      "description": {
+        "ar": "Noble oak unisex من Amber Oud — عود بنوتات مميزة.",
+        "en": "Noble oak unisex by Amber Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "amber-oud",
+      "categoryId": "oud",
+      "price": 2550,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 15,
+      "images": [
+        "https://cdn.fragella.com/images/noble-oak-amber-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "angelica",
+          "bergamot",
+          "grapefruit",
+          "lemon",
+          "pepper"
+        ],
+        "heart": [
+          "cardamom",
+          "labdanum",
+          "oud",
+          "rose geranium",
+          "sandalwood"
+        ],
+        "base": [
+          "amber",
+          "benzoin",
+          "labdanum",
+          "musk",
+          "oud"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#4A3320",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 53
+    },
+    {
+      "id": "spice-touch-amber-oud-unisex",
+      "slug": "spice-touch-amber-oud-unisex",
+      "name": {
+        "ar": "Spice Touch unisex",
+        "en": "Spice Touch unisex"
+      },
+      "description": {
+        "ar": "Spice Touch unisex من Amber Oud — عود بنوتات مميزة.",
+        "en": "Spice Touch unisex by Amber Oud — a oud fragrance with a distinctive character."
+      },
+      "brandId": "amber-oud",
+      "categoryId": "oud",
+      "price": 1950,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 0,
+      "images": [
+        "https://cdn.fragella.com/images/spice-touch-amber-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Citruses",
+          "Spices"
+        ],
+        "heart": [
+          "Fruity Notes",
+          "Patchouli",
+          "Rose"
+        ],
+        "base": [
+          "Agarwood (Oud)",
+          "Amber",
+          "Musk",
+          "dark woodsy notes"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#4A3320",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 41
+    },
+    {
+      "id": "echo-de-bois-amber-oud-unisex",
+      "slug": "echo-de-bois-amber-oud-unisex",
+      "name": {
+        "ar": "ECHO DE BOIS unisex",
+        "en": "ECHO DE BOIS unisex"
+      },
+      "description": {
+        "ar": "ECHO DE BOIS unisex من Amber Oud — منعش بنوتات مميزة.",
+        "en": "ECHO DE BOIS unisex by Amber Oud — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "amber-oud",
+      "categoryId": "fresh",
+      "price": 3600,
+      "salePrice": 2900,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 2,
+      "images": [
+        "https://cdn.fragella.com/images/echo-de-bois-amber-oud-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "bergamot",
+          "citron",
+          "grass",
+          "mandarin orange",
+          "water notes"
+        ],
+        "heart": [
+          "fig leaf",
+          "green notes",
+          "green tea",
+          "leather",
+          "water notes"
+        ],
+        "base": [
+          "cedar",
+          "cedarwood",
+          "tonka bean",
+          "vanilla",
+          "woody notes"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#6B4A2E",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 264
+    },
+    {
+      "id": "Demeter-Sandalwood",
+      "slug": "demeter-sandalwood",
+      "name": {
+        "ar": "Demeter Sandalwood",
+        "en": "Demeter Sandalwood"
+      },
+      "description": {
+        "ar": "Demeter Sandalwood من Demeter — عنبري بنوتات مميزة.",
+        "en": "Demeter Sandalwood by Demeter — a amber fragrance with a distinctive character."
+      },
+      "brandId": "demeter",
+      "categoryId": "amber",
+      "price": 3900,
+      "salePrice": 3100,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 2,
+      "images": [
+        "https://cdn.fragella.com/images/demeter-sandalwood.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDC",
+      "notes": {
+        "top": [
+          "fig tree",
+          "floral notes",
+          "iris",
+          "sandalwood",
+          "syrup"
+        ],
+        "heart": [
+          "amyris",
+          "cedar",
+          "heliotrope",
+          "violet",
+          "woodsy notes"
+        ],
+        "base": [
+          "amber",
+          "clove",
+          "musk",
+          "patchouli",
+          "sandalwood"
+        ]
+      },
+      "family": {
+        "ar": "عنبري",
+        "en": "Amber"
+      },
+      "accent": "#6B4A2E",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.8,
+      "reviewsCount": 40
+    },
+    {
+      "id": "Solinotes-Sandalwood",
+      "slug": "solinotes-sandalwood",
+      "name": {
+        "ar": "Solinotes Sandalwood",
+        "en": "Solinotes Sandalwood"
+      },
+      "description": {
+        "ar": "Solinotes Sandalwood من Solinotes — منعش بنوتات مميزة.",
+        "en": "Solinotes Sandalwood by Solinotes — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "solinotes",
+      "categoryId": "fresh",
+      "price": 5200,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 24,
+      "images": [
+        "https://cdn.fragella.com/images/solinotes-sandalwood.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Cumin",
+          "Saffron"
+        ],
+        "heart": [
+          "Fig Wood Bark",
+          "Iris"
+        ],
+        "base": [
+          "White Sandalwood",
+          "Musk"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#5A3E2B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.9,
+      "reviewsCount": 146
+    },
+    {
+      "id": "sandalwood-pacifica-unisex",
+      "slug": "sandalwood-pacifica-unisex",
+      "name": {
+        "ar": "Sandalwood unisex",
+        "en": "Sandalwood unisex"
+      },
+      "description": {
+        "ar": "Sandalwood unisex من Pacifica — منعش بنوتات مميزة.",
+        "en": "Sandalwood unisex by Pacifica — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "pacifica",
+      "categoryId": "fresh",
+      "price": 1850,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 15,
+      "images": [
+        "https://cdn.fragella.com/images/sandalwood-pacifica-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Tangerine",
+          "Mandarin Orange",
+          "Sweet Orange"
+        ],
+        "heart": [
+          "Sandalwood"
+        ],
+        "base": [
+          "Sandalwood"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#B57B6E",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.8,
+      "reviewsCount": 249
+    },
+    {
+      "id": "Nicole-Miller-Sandalwood",
+      "slug": "nicole-miller-sandalwood",
+      "name": {
+        "ar": "Nicole Miller Sandalwood",
+        "en": "Nicole Miller Sandalwood"
+      },
+      "description": {
+        "ar": "Nicole Miller Sandalwood من Nicole Miller — زهري بنوتات مميزة.",
+        "en": "Nicole Miller Sandalwood by Nicole Miller — a floral fragrance with a distinctive character."
+      },
+      "brandId": "nicole-miller",
+      "categoryId": "floral",
+      "price": 5400,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 8,
+      "images": [
+        "https://cdn.fragella.com/images/nicole-miller-sandalwood.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Peach",
+          "Plum",
+          "Aldehydes",
+          "Coriander",
+          "Mandarin Orange"
+        ],
+        "heart": [
+          "Honey",
+          "Tuberose",
+          "Ylang-Ylang",
+          "Carnation",
+          "Jasmine"
+        ],
+        "base": [
+          "Amber",
+          "Sandalwood",
+          "Vanilla",
+          "Benzoin",
+          "Tonka Bean"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#9A6A8B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 130
+    },
+    {
+      "id": "sandalwood-eila-unisex",
+      "slug": "sandalwood-eila-unisex",
+      "name": {
+        "ar": "Sandalwood unisex",
+        "en": "Sandalwood unisex"
+      },
+      "description": {
+        "ar": "Sandalwood unisex من Eila — زهري بنوتات مميزة.",
+        "en": "Sandalwood unisex by Eila — a floral fragrance with a distinctive character."
+      },
+      "brandId": "eila",
+      "categoryId": "floral",
+      "price": 3700,
+      "salePrice": 2950,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 10,
+      "images": [
+        "https://cdn.fragella.com/images/sandalwood-eila-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Nutmeg",
+          "Saffron",
+          "Rose"
+        ],
+        "heart": [
+          "Cashmere Wood",
+          "Sandalwood",
+          "Jasmine"
+        ],
+        "base": [
+          "Amber",
+          "Musk",
+          "Vetiver"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#7E8B6A",
+      "isFeatured": true,
+      "isNew": false,
+      "rating": 4.6,
+      "reviewsCount": 76
+    },
+    {
+      "id": "sandalwood-floris-unisex",
+      "slug": "sandalwood-floris-unisex",
+      "name": {
+        "ar": "Sandalwood unisex",
+        "en": "Sandalwood unisex"
+      },
+      "description": {
+        "ar": "Sandalwood unisex من Floris — زهري بنوتات مميزة.",
+        "en": "Sandalwood unisex by Floris — a floral fragrance with a distinctive character."
+      },
+      "brandId": "floris",
+      "categoryId": "floral",
+      "price": 4200,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 0,
+      "images": [
+        "https://cdn.fragella.com/images/sandalwood-floris-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Cardamom",
+          "Black Pepper",
+          "Bergamot",
+          "Rose"
+        ],
+        "heart": [
+          "Orris",
+          "Star Anise"
+        ],
+        "base": [
+          "Sandalwood",
+          "Musk",
+          "Patchouli"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#9A6A8B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4.1,
+      "reviewsCount": 266
+    },
+    {
+      "id": "Arlyn-Warm-Sandalwood",
+      "slug": "arlyn-warm-sandalwood",
+      "name": {
+        "ar": "Arlyn Warm Sandalwood",
+        "en": "Arlyn Warm Sandalwood"
+      },
+      "description": {
+        "ar": "Arlyn Warm Sandalwood من Arlyn — عنبري بنوتات مميزة.",
+        "en": "Arlyn Warm Sandalwood by Arlyn — a amber fragrance with a distinctive character."
+      },
+      "brandId": "arlyn",
+      "categoryId": "amber",
+      "price": 5900,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 4,
+      "images": [
+        "https://cdn.fragella.com/images/arlyn-warm-sandalwood.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "cardamom",
+          "mandarin orange",
+          "papyrus"
+        ],
+        "heart": [
+          "amber",
+          "iris",
+          "papyrus",
+          "violet",
+          "virginia cedar"
+        ],
+        "base": [
+          "leather",
+          "musk",
+          "olive",
+          "papyrus",
+          "sandalwood"
+        ]
+      },
+      "family": {
+        "ar": "عنبري",
+        "en": "Amber"
+      },
+      "accent": "#3B342C",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.8,
+      "reviewsCount": 210
+    },
+    {
+      "id": "Yardley-Imperial-Sandalwood",
+      "slug": "yardley-imperial-sandalwood",
+      "name": {
+        "ar": "Yardley Imperial Sandalwood",
+        "en": "Yardley Imperial Sandalwood"
+      },
+      "description": {
+        "ar": "Yardley Imperial Sandalwood من Yardley — زهري بنوتات مميزة.",
+        "en": "Yardley Imperial Sandalwood by Yardley — a floral fragrance with a distinctive character."
+      },
+      "brandId": "yardley",
+      "categoryId": "floral",
+      "price": 4900,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 16,
+      "images": [
+        "https://cdn.fragella.com/images/yardley-imperial-sandalwood.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "black pepper",
+          "grapefruit blossom",
+          "red chilli pepper",
+          "spruce",
+          "syringa"
+        ],
+        "heart": [
+          "syrup"
+        ],
+        "base": [
+          "amber",
+          "metallic notes",
+          "musk",
+          "sandalwood",
+          "white chocolate"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#5A3E2B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.6,
+      "reviewsCount": 250
+    },
+    {
+      "id": "Majouri-Silky-Sandalwood",
+      "slug": "majouri-silky-sandalwood",
+      "name": {
+        "ar": "Majouri Silky Sandalwood",
+        "en": "Majouri Silky Sandalwood"
+      },
+      "description": {
+        "ar": "Majouri Silky Sandalwood من Majouri — عنبري بنوتات مميزة.",
+        "en": "Majouri Silky Sandalwood by Majouri — a amber fragrance with a distinctive character."
+      },
+      "brandId": "majouri",
+      "categoryId": "amber",
+      "price": 4900,
+      "salePrice": 3900,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 14,
+      "images": [
+        "https://cdn.fragella.com/images/majouri-silky-sandalwood.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Incense",
+          "Pink Pepper"
+        ],
+        "heart": [
+          "Sandalwood",
+          "Cedar"
+        ],
+        "base": [
+          "Myrrh",
+          "Amber"
+        ]
+      },
+      "family": {
+        "ar": "عنبري",
+        "en": "Amber"
+      },
+      "accent": "#7E8B6A",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 80
+    },
+    {
+      "id": "Bohoboco-Sandalwood-Neroli",
+      "slug": "bohoboco-sandalwood-neroli",
+      "name": {
+        "ar": "Bohoboco Sandalwood Neroli",
+        "en": "Bohoboco Sandalwood Neroli"
+      },
+      "description": {
+        "ar": "Bohoboco Sandalwood Neroli من Bohoboco — زهري بنوتات مميزة.",
+        "en": "Bohoboco Sandalwood Neroli by Bohoboco — a floral fragrance with a distinctive character."
+      },
+      "brandId": "bohoboco",
+      "categoryId": "floral",
+      "price": 4150,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 25,
+      "images": [
+        "https://cdn.fragella.com/images/bohoboco-sandalwood-neroli.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Sandalwood",
+          "Neroli",
+          "Bergamot"
+        ],
+        "heart": [
+          "Sandalwood",
+          "Smoke",
+          "Jasmine"
+        ],
+        "base": [
+          "Sandalwood",
+          "Cedar",
+          "Musk"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#9C5B3B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.8,
+      "reviewsCount": 35
+    },
+    {
+      "id": "New-Musk",
+      "slug": "new-musk",
+      "name": {
+        "ar": "New Musk",
+        "en": "New Musk"
+      },
+      "description": {
+        "ar": "New Musk من Musk — زهري بنوتات مميزة.",
+        "en": "New Musk by Musk — a floral fragrance with a distinctive character."
+      },
+      "brandId": "musk",
+      "categoryId": "floral",
+      "price": 2500,
+      "salePrice": 2000,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 22,
+      "images": [
+        "https://cdn.fragella.com/images/new-musk.jpg"
+      ],
+      "gender": "men",
+      "concentration": "EDC",
+      "notes": {
+        "top": [
+          "fir resin",
+          "grasse rose",
+          "jasmine",
+          "orris root",
+          "pink pepper"
+        ],
+        "heart": [
+          "civet",
+          "jasmine",
+          "lily",
+          "sequoia",
+          "tuberose"
+        ],
+        "base": [
+          "amber",
+          "honey",
+          "lily",
+          "musk",
+          "synthetic civet"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#7E8B6A",
+      "isFeatured": false,
+      "isNew": true,
+      "rating": 4,
+      "reviewsCount": 172
+    },
+    {
+      "id": "Initio-Musk-Therapy",
+      "slug": "initio-musk-therapy",
+      "name": {
+        "ar": "Initio Musk Therapy",
+        "en": "Initio Musk Therapy"
+      },
+      "description": {
+        "ar": "Initio Musk Therapy من Initio Parfums Prives — زهري بنوتات مميزة.",
+        "en": "Initio Musk Therapy by Initio Parfums Prives — a floral fragrance with a distinctive character."
+      },
+      "brandId": "initio-parfums-prives",
+      "categoryId": "floral",
+      "price": 2800,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 8,
+      "images": [
+        "https://cdn.fragella.com/images/initio-musk-therapy.jpg"
+      ],
+      "gender": "men",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "bergamot",
+          "grapefruit",
+          "green notes",
+          "lemon",
+          "mandarin orange"
+        ],
+        "heart": [
+          "flowers",
+          "freesia",
+          "fruits",
+          "magnolia",
+          "rhubarb"
+        ],
+        "base": [
+          "cedar",
+          "musk",
+          "sandalwood",
+          "white musk",
+          "woody notes"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#5A3E2B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4.1,
+      "reviewsCount": 158
+    },
+    {
+      "id": "Montale-Paris-Musk-To-Musk",
+      "slug": "montale-paris-musk-to-musk",
+      "name": {
+        "ar": "Montale Paris Musk To Musk",
+        "en": "Montale Paris Musk To Musk"
+      },
+      "description": {
+        "ar": "Montale Paris Musk To Musk من Montale — عود بنوتات مميزة.",
+        "en": "Montale Paris Musk To Musk by Montale — a oud fragrance with a distinctive character."
+      },
+      "brandId": "montale",
+      "categoryId": "oud",
+      "price": 5150,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 5,
+      "images": [
+        "https://cdn.fragella.com/images/montale-paris-musk-to-musk.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "amber",
+          "nutmeg",
+          "oud"
+        ],
+        "heart": [
+          "amber",
+          "musk",
+          "oud",
+          "patchouli"
+        ],
+        "base": [
+          "amber",
+          "musk",
+          "oud",
+          "teak wood"
+        ]
+      },
+      "family": {
+        "ar": "عود",
+        "en": "Oud"
+      },
+      "accent": "#7C8AA0",
+      "isFeatured": true,
+      "isNew": false,
+      "rating": 4.5,
+      "reviewsCount": 15
+    },
+    {
+      "id": "musk-to-musk-fanette-unisex",
+      "slug": "musk-to-musk-fanette-unisex",
+      "name": {
+        "ar": "Musk to Musk unisex",
+        "en": "Musk to Musk unisex"
+      },
+      "description": {
+        "ar": "Musk to Musk unisex من Fanette — زهري بنوتات مميزة.",
+        "en": "Musk to Musk unisex by Fanette — a floral fragrance with a distinctive character."
+      },
+      "brandId": "fanette",
+      "categoryId": "floral",
+      "price": 3850,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 29,
+      "images": [
+        "https://cdn.fragella.com/images/musk-to-musk-fanette-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDC",
+      "notes": {
+        "top": [
+          "Peach",
+          "Bergamot"
+        ],
+        "heart": [
+          "Ylang-Ylang"
+        ],
+        "base": [
+          "Vanilla",
+          "Musk",
+          "Woody Notes"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#9C5B3B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 179
+    },
+    {
+      "id": "Jovan-Musk",
+      "slug": "jovan-musk",
+      "name": {
+        "ar": "Jovan Musk",
+        "en": "Jovan Musk"
+      },
+      "description": {
+        "ar": "Jovan Musk من Jovan — زهري بنوتات مميزة.",
+        "en": "Jovan Musk by Jovan — a floral fragrance with a distinctive character."
+      },
+      "brandId": "jovan",
+      "categoryId": "floral",
+      "price": 2300,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 4,
+      "images": [
+        "https://cdn.fragella.com/images/jovan-musk.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDC",
+      "notes": {
+        "top": [
+          "Carnation",
+          "Pepper",
+          "Amalfi Lemon",
+          "Lime"
+        ],
+        "heart": [
+          "Spices",
+          "Lavender",
+          "Amber",
+          "Mint"
+        ],
+        "base": [
+          "Musk",
+          "Woodsy Notes"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#3B342C",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.9,
+      "reviewsCount": 238
+    },
+    {
+      "id": "Musk-Dana",
+      "slug": "musk-dana",
+      "name": {
+        "ar": "Musk Dana",
+        "en": "Musk Dana"
+      },
+      "description": {
+        "ar": "Musk Dana من Dana — زهري بنوتات مميزة.",
+        "en": "Musk Dana by Dana — a floral fragrance with a distinctive character."
+      },
+      "brandId": "dana",
+      "categoryId": "floral",
+      "price": 3700,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 20,
+      "images": [
+        "https://cdn.fragella.com/images/musk-dana.jpg"
+      ],
+      "gender": "men",
+      "concentration": "EDT",
+      "notes": {
+        "top": [
+          "Bergamot",
+          "Aldehydes",
+          "Galbanum"
+        ],
+        "heart": [
+          "Rose",
+          "Pepper",
+          "Orange Blossom"
+        ],
+        "base": [
+          "Amber",
+          "Musk",
+          "Sandalwood"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#5A3E2B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 226
+    },
+    {
+      "id": "Monsieur-Musk",
+      "slug": "monsieur-musk",
+      "name": {
+        "ar": "Monsieur Musk",
+        "en": "Monsieur Musk"
+      },
+      "description": {
+        "ar": "Monsieur Musk من Dana — عنبري بنوتات مميزة.",
+        "en": "Monsieur Musk by Dana — a amber fragrance with a distinctive character."
+      },
+      "brandId": "dana",
+      "categoryId": "amber",
+      "price": 1600,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 24,
+      "images": [
+        "https://cdn.fragella.com/images/monsieur-musk.jpg"
+      ],
+      "gender": "men",
+      "concentration": "EDT",
+      "notes": {
+        "top": [
+          "spices"
+        ],
+        "heart": [
+          "spices",
+          "tobacco"
+        ],
+        "base": [
+          "musk",
+          "tobacco"
+        ]
+      },
+      "family": {
+        "ar": "عنبري",
+        "en": "Amber"
+      },
+      "accent": "#5A3E2B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4.1,
+      "reviewsCount": 174
+    },
+    {
+      "id": "Solinotes-Musk",
+      "slug": "solinotes-musk",
+      "name": {
+        "ar": "Solinotes Musk",
+        "en": "Solinotes Musk"
+      },
+      "description": {
+        "ar": "Solinotes Musk من Solinotes — مسك بنوتات مميزة.",
+        "en": "Solinotes Musk by Solinotes — a musk fragrance with a distinctive character."
+      },
+      "brandId": "solinotes",
+      "categoryId": "musk",
+      "price": 5500,
+      "salePrice": 4400,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 14,
+      "images": [
+        "https://cdn.fragella.com/images/solinotes-musk.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "buchu or agathosma"
+        ],
+        "heart": [
+          "australian sandalwood",
+          "labdanum",
+          "muguet",
+          "rose",
+          "vanilla"
+        ],
+        "base": [
+          "ambroxan",
+          "cedar",
+          "musk",
+          "osmanthus",
+          "patchouli"
+        ]
+      },
+      "family": {
+        "ar": "مسك",
+        "en": "Musk"
+      },
+      "accent": "#7E8B6A",
+      "isFeatured": false,
+      "isNew": true,
+      "rating": 3.9,
+      "reviewsCount": 192
+    },
+    {
+      "id": "Amber-Musk",
+      "slug": "amber-musk",
+      "name": {
+        "ar": "Amber Musk",
+        "en": "Amber Musk"
+      },
+      "description": {
+        "ar": "Amber Musk من Shiara — عنبري بنوتات مميزة.",
+        "en": "Amber Musk by Shiara — a amber fragrance with a distinctive character."
+      },
+      "brandId": "shiara",
+      "categoryId": "amber",
+      "price": 1850,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 21,
+      "images": [
+        "https://cdn.fragella.com/images/amber-musk.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDC",
+      "notes": {
+        "top": [
+          "bergamot",
+          "coriander",
+          "fig tree",
+          "floral notes",
+          "macarons"
+        ],
+        "heart": [
+          "amber",
+          "false jasmine",
+          "musk",
+          "talc",
+          "vanilla"
+        ],
+        "base": [
+          "musk"
+        ]
+      },
+      "family": {
+        "ar": "عنبري",
+        "en": "Amber"
+      },
+      "accent": "#7C8AA0",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.8,
+      "reviewsCount": 59
+    },
+    {
+      "id": "Musk-Etro",
+      "slug": "musk-etro",
+      "name": {
+        "ar": "Musk Etro",
+        "en": "Musk Etro"
+      },
+      "description": {
+        "ar": "Musk Etro من Etro — منعش بنوتات مميزة.",
+        "en": "Musk Etro by Etro — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "etro",
+      "categoryId": "fresh",
+      "price": 5800,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 12,
+      "images": [
+        "https://cdn.fragella.com/images/musk-etro.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDT",
+      "notes": {
+        "top": [
+          "Verbena",
+          "Bergamot",
+          "Grapefruit"
+        ],
+        "heart": [
+          "Sandalwood",
+          "Guaiac Wood",
+          "Cedar",
+          "White Rose",
+          "Lily-of-the-Valley"
+        ],
+        "base": [
+          "Musk",
+          "Sandalwood"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#5A3E2B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.9,
+      "reviewsCount": 78
+    },
+    {
+      "id": "Candies-Citrus-Sorbet",
+      "slug": "candies-citrus-sorbet",
+      "name": {
+        "ar": "Candies Citrus Sorbet",
+        "en": "Candies Citrus Sorbet"
+      },
+      "description": {
+        "ar": "Candies Citrus Sorbet من Candies — زهري بنوتات مميزة.",
+        "en": "Candies Citrus Sorbet by Candies — a floral fragrance with a distinctive character."
+      },
+      "brandId": "candies",
+      "categoryId": "floral",
+      "price": 1750,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 23,
+      "images": [
+        "https://cdn.fragella.com/images/candies-citrus-sorbet.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Amalfi Lemon",
+          "Bergamot",
+          "Mandarin Orange"
+        ],
+        "heart": [
+          "Jasmine",
+          "Basil",
+          "Neroli",
+          "Mint"
+        ],
+        "base": [
+          "Musk",
+          "Tonka Bean"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#8A7E6A",
+      "isFeatured": false,
+      "isNew": true,
+      "rating": 4,
+      "reviewsCount": 117
+    },
+    {
+      "id": "Hollister-Citrus-Pop",
+      "slug": "hollister-citrus-pop",
+      "name": {
+        "ar": "Hollister Citrus Pop",
+        "en": "Hollister Citrus Pop"
+      },
+      "description": {
+        "ar": "Hollister Citrus Pop من Hollister — منعش بنوتات مميزة.",
+        "en": "Hollister Citrus Pop by Hollister — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "hollister",
+      "categoryId": "fresh",
+      "price": 2900,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 8,
+      "images": [
+        "https://cdn.fragella.com/images/hollister-citrus-pop.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Clementine",
+          "Orange",
+          "Pink Grapefruit"
+        ],
+        "heart": [
+          "Peach",
+          "Pink Freesia",
+          "Mint"
+        ],
+        "base": [
+          "Musk",
+          "Vetiver",
+          "Hinoki Wood"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#3B342C",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.7,
+      "reviewsCount": 270
+    },
+    {
+      "id": "Bdk-Citrus-Riviera",
+      "slug": "bdk-citrus-riviera",
+      "name": {
+        "ar": "Bdk Citrus Riviera",
+        "en": "Bdk Citrus Riviera"
+      },
+      "description": {
+        "ar": "Bdk Citrus Riviera من Bdk Parfums — زهري بنوتات مميزة.",
+        "en": "Bdk Citrus Riviera by Bdk Parfums — a floral fragrance with a distinctive character."
+      },
+      "brandId": "bdk-parfums",
+      "categoryId": "floral",
+      "price": 3700,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 28,
+      "images": [
+        "https://cdn.fragella.com/images/bdk-citrus-riviera.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Italian Lemon",
+          "Neroli",
+          "Italian Mandarin",
+          "Fig"
+        ],
+        "heart": [
+          "Watery Notes",
+          "Green Accord",
+          "Eucalyptus",
+          "Orange Blossom",
+          "Strawberry"
+        ],
+        "base": [
+          "Haitian Vetiver",
+          "White Musk",
+          "Tonka Bean",
+          "Indonesian Patchouli Leaf"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#5A3E2B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.8,
+      "reviewsCount": 206
+    },
+    {
+      "id": "citrus-l-erbolario-unisex",
+      "slug": "citrus-l-erbolario-unisex",
+      "name": {
+        "ar": "Citrus unisex",
+        "en": "Citrus unisex"
+      },
+      "description": {
+        "ar": "Citrus unisex من L'Erbolario — منعش بنوتات مميزة.",
+        "en": "Citrus unisex by L'Erbolario — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "l-erbolario",
+      "categoryId": "fresh",
+      "price": 4950,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 11,
+      "images": [
+        "https://cdn.fragella.com/images/citrus-lerbolario-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Pink Grapefruit",
+          "Grapefruit",
+          "Blood Orange",
+          "Lime",
+          "Yellow Mandarin"
+        ],
+        "heart": [
+          "Galbanum",
+          "Pineapple",
+          "Ylang-Ylang",
+          "Pear",
+          "Gardenia"
+        ],
+        "base": [
+          "Cassis",
+          "Lemon Leaf",
+          "Palisander Rosewood"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#4A3320",
+      "isFeatured": true,
+      "isNew": false,
+      "rating": 4.7,
+      "reviewsCount": 161
+    },
+    {
+      "id": "Aeropostale-Citrus-Daydream",
+      "slug": "aeropostale-citrus-daydream",
+      "name": {
+        "ar": "Aeropostale Citrus Daydream",
+        "en": "Aeropostale Citrus Daydream"
+      },
+      "description": {
+        "ar": "Aeropostale Citrus Daydream من Aeropostale — منعش بنوتات مميزة.",
+        "en": "Aeropostale Citrus Daydream by Aeropostale — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "aeropostale",
+      "categoryId": "fresh",
+      "price": 3350,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 17,
+      "images": [
+        "https://cdn.fragella.com/images/aeropostale-citrus-daydream.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "bergamot",
+          "mandarin orange",
+          "orange",
+          "pepper",
+          "tangerine"
+        ],
+        "heart": [
+          "cacao",
+          "clary sage",
+          "coconut",
+          "coconut milk",
+          "patchouli"
+        ],
+        "base": [
+          "ambroxan",
+          "cashmeran",
+          "musk",
+          "vanilla",
+          "white musk"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#7C8AA0",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4.2,
+      "reviewsCount": 139
+    },
+    {
+      "id": "Amouroud-Smoky-Citrus",
+      "slug": "amouroud-smoky-citrus",
+      "name": {
+        "ar": "Amouroud Smoky Citrus",
+        "en": "Amouroud Smoky Citrus"
+      },
+      "description": {
+        "ar": "Amouroud Smoky Citrus من Amouroud — زهري بنوتات مميزة.",
+        "en": "Amouroud Smoky Citrus by Amouroud — a floral fragrance with a distinctive character."
+      },
+      "brandId": "amouroud",
+      "categoryId": "floral",
+      "price": 5900,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 8,
+      "images": [
+        "https://cdn.fragella.com/images/amouroud-smoky-citrus.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Italian Lemon",
+          "Petitgrain",
+          "Bergamot"
+        ],
+        "heart": [
+          "Lavender",
+          "Mineral notes",
+          "Eucalyptus"
+        ],
+        "base": [
+          "Oakmoss",
+          "Leather",
+          "Woodsy Notes",
+          "Patchouli"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#3B342C",
+      "isFeatured": true,
+      "isNew": false,
+      "rating": 4.8,
+      "reviewsCount": 270
+    },
+    {
+      "id": "Molinard-Citrus-Noir",
+      "slug": "molinard-citrus-noir",
+      "name": {
+        "ar": "Molinard Citrus Noir",
+        "en": "Molinard Citrus Noir"
+      },
+      "description": {
+        "ar": "Molinard Citrus Noir من Molinard — منعش بنوتات مميزة.",
+        "en": "Molinard Citrus Noir by Molinard — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "molinard",
+      "categoryId": "fresh",
+      "price": 4950,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 11,
+      "images": [
+        "https://cdn.fragella.com/images/molinard-citrus-noir.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Citron",
+          "Calamansi",
+          "Bergamot",
+          "Pepper",
+          "elemi"
+        ],
+        "heart": [
+          "Cypress",
+          "Amyl Salicylate",
+          "Jasmine"
+        ],
+        "base": [
+          "Incense",
+          "Vetiver",
+          "Amber"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#4A3320",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.8,
+      "reviewsCount": 21
+    },
+    {
+      "id": "citrus-circus-snif-unisex",
+      "slug": "citrus-circus-snif-unisex",
+      "name": {
+        "ar": "Citrus Circus unisex",
+        "en": "Citrus Circus unisex"
+      },
+      "description": {
+        "ar": "Citrus Circus unisex من Snif — منعش بنوتات مميزة.",
+        "en": "Citrus Circus unisex by Snif — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "snif",
+      "categoryId": "fresh",
+      "price": 2350,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 5,
+      "images": [
+        "https://cdn.fragella.com/images/citrus-circus-snif-unisex.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "bergamot",
+          "lemon",
+          "lime",
+          "mandarin orange",
+          "virginia cedar"
+        ],
+        "heart": [
+          "ambroxan",
+          "geranium",
+          "grapefruit",
+          "orange",
+          "petitgrain"
+        ],
+        "base": [
+          "amber",
+          "amberwood",
+          "benzoin",
+          "incense",
+          "sandalwood"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#9C5B3B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.9,
+      "reviewsCount": 99
+    },
+    {
+      "id": "D.S.-&-Durga-Italian-Citrus",
+      "slug": "d-s-durga-italian-citrus",
+      "name": {
+        "ar": "D.S. & Durga Italian Citrus",
+        "en": "D.S. & Durga Italian Citrus"
+      },
+      "description": {
+        "ar": "D.S. & Durga Italian Citrus من D.S. & Durga — منعش بنوتات مميزة.",
+        "en": "D.S. & Durga Italian Citrus by D.S. & Durga — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "d-s-durga",
+      "categoryId": "fresh",
+      "price": 2450,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 13,
+      "images": [
+        "https://cdn.fragella.com/images/d.s.-&-durga-italian-citrus.jpg"
+      ],
+      "gender": "men",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "green mandarin",
+          "lemon",
+          "orange"
+        ],
+        "heart": [
+          "ginger",
+          "lavender",
+          "orange blossom",
+          "patchouli",
+          "ylang ylang"
+        ],
+        "base": [
+          "ambrette",
+          "musk"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#7C8AA0",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.7,
+      "reviewsCount": 191
+    },
+    {
+      "id": "Vilhelm-Parfumerie-Black-Citrus",
+      "slug": "vilhelm-parfumerie-black-citrus",
+      "name": {
+        "ar": "Vilhelm Parfumerie Black Citrus",
+        "en": "Vilhelm Parfumerie Black Citrus"
+      },
+      "description": {
+        "ar": "Vilhelm Parfumerie Black Citrus من Vilhelm Parfumerie — زهري بنوتات مميزة.",
+        "en": "Vilhelm Parfumerie Black Citrus by Vilhelm Parfumerie — a floral fragrance with a distinctive character."
+      },
+      "brandId": "vilhelm-parfumerie",
+      "categoryId": "floral",
+      "price": 5600,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 16,
+      "images": [
+        "https://cdn.fragella.com/images/vilhelm-parfumerie-black-citrus.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Calabrian bergamot",
+          "Cardamom"
+        ],
+        "heart": [
+          "Mate",
+          "Violet"
+        ],
+        "base": [
+          "Birch",
+          "Patchouli"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#3B342C",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.7,
+      "reviewsCount": 54
+    },
+    {
+      "id": "Vanilla-Fields",
+      "slug": "vanilla-fields",
+      "name": {
+        "ar": "Vanilla Fields",
+        "en": "Vanilla Fields"
+      },
+      "description": {
+        "ar": "Vanilla Fields من Coty — زهري بنوتات مميزة.",
+        "en": "Vanilla Fields by Coty — a floral fragrance with a distinctive character."
+      },
+      "brandId": "coty",
+      "categoryId": "floral",
+      "price": 3400,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 16,
+      "images": [
+        "https://cdn.fragella.com/images/vanilla-fields.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDC",
+      "notes": {
+        "top": [
+          "Coconut",
+          "Peach",
+          "Bergamot"
+        ],
+        "heart": [
+          "Jasmine",
+          "Geranium",
+          "Lily-of-the-Valley"
+        ],
+        "base": [
+          "Vanilla",
+          "Tonka Bean",
+          "Amber",
+          "Sandalwood",
+          "Musk"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#5A3E2B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4.1,
+      "reviewsCount": 250
+    },
+    {
+      "id": "Vanilla-Musk",
+      "slug": "vanilla-musk",
+      "name": {
+        "ar": "Vanilla Musk",
+        "en": "Vanilla Musk"
+      },
+      "description": {
+        "ar": "Vanilla Musk من Coty — عنبري بنوتات مميزة.",
+        "en": "Vanilla Musk by Coty — a amber fragrance with a distinctive character."
+      },
+      "brandId": "coty",
+      "categoryId": "amber",
+      "price": 2950,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 29,
+      "images": [
+        "https://cdn.fragella.com/images/vanilla-musk.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDC",
+      "notes": {
+        "top": [
+          "cedar",
+          "sandalwood"
+        ],
+        "heart": [
+          "cedar",
+          "cistus incanus",
+          "musk",
+          "tonka bean",
+          "vanilla"
+        ],
+        "base": [
+          "cedar",
+          "musk",
+          "sandalwood",
+          "vanilla"
+        ]
+      },
+      "family": {
+        "ar": "عنبري",
+        "en": "Amber"
+      },
+      "accent": "#9C5B3B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 291
+    },
+    {
+      "id": "Vanilla-Vibes",
+      "slug": "vanilla-vibes",
+      "name": {
+        "ar": "Vanilla Vibes",
+        "en": "Vanilla Vibes"
+      },
+      "description": {
+        "ar": "Vanilla Vibes من Juliette Has A Gun — عنبري بنوتات مميزة.",
+        "en": "Vanilla Vibes by Juliette Has A Gun — a amber fragrance with a distinctive character."
+      },
+      "brandId": "juliette-has-a-gun",
+      "categoryId": "amber",
+      "price": 4100,
+      "salePrice": 3300,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 6,
+      "images": [
+        "https://cdn.fragella.com/images/vanilla-vibes.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Salt"
+        ],
+        "heart": [
+          "Vanilla Absolute",
+          "Orchid"
+        ],
+        "base": [
+          "Tonka Bean",
+          "Sandalwood",
+          "Musk",
+          "Benzoin"
+        ]
+      },
+      "family": {
+        "ar": "عنبري",
+        "en": "Amber"
+      },
+      "accent": "#B08D57",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.8,
+      "reviewsCount": 44
+    },
+    {
+      "id": "Solinotes-Vanilla",
+      "slug": "solinotes-vanilla",
+      "name": {
+        "ar": "Solinotes Vanilla",
+        "en": "Solinotes Vanilla"
+      },
+      "description": {
+        "ar": "Solinotes Vanilla من Solinotes — عنبري بنوتات مميزة.",
+        "en": "Solinotes Vanilla by Solinotes — a amber fragrance with a distinctive character."
+      },
+      "brandId": "solinotes",
+      "categoryId": "amber",
+      "price": 1650,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 29,
+      "images": [
+        "https://cdn.fragella.com/images/solinotes-vanilla.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "spices",
+          "tonka bean",
+          "vanilla",
+          "white flowers"
+        ],
+        "heart": [
+          "spices",
+          "tonka bean",
+          "white flowers"
+        ],
+        "base": [
+          "tonka bean"
+        ]
+      },
+      "family": {
+        "ar": "عنبري",
+        "en": "Amber"
+      },
+      "accent": "#3E5C57",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4.1,
+      "reviewsCount": 235
+    },
+    {
+      "id": "Lovery-Vanilla",
+      "slug": "lovery-vanilla",
+      "name": {
+        "ar": "Lovery Vanilla",
+        "en": "Lovery Vanilla"
+      },
+      "description": {
+        "ar": "Lovery Vanilla من Lovery — عنبري بنوتات مميزة.",
+        "en": "Lovery Vanilla by Lovery — a amber fragrance with a distinctive character."
+      },
+      "brandId": "lovery",
+      "categoryId": "amber",
+      "price": 5200,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 4,
+      "images": [
+        "https://cdn.fragella.com/images/lovery-vanilla.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "bergamot",
+          "heliotrope",
+          "palisander rosewood",
+          "salt",
+          "vanille"
+        ],
+        "heart": [
+          "amber",
+          "bran",
+          "licorice",
+          "patchouli",
+          "vanila"
+        ],
+        "base": [
+          "benzoin",
+          "musk",
+          "patchouli",
+          "tonka bean",
+          "vanilla"
+        ]
+      },
+      "family": {
+        "ar": "عنبري",
+        "en": "Amber"
+      },
+      "accent": "#5A3E2B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4.2,
+      "reviewsCount": 266
+    },
+    {
+      "id": "Vanilla-Sunrise",
+      "slug": "vanilla-sunrise",
+      "name": {
+        "ar": "Vanilla Sunrise",
+        "en": "Vanilla Sunrise"
+      },
+      "description": {
+        "ar": "Vanilla Sunrise من Forever 21 — عنبري بنوتات مميزة.",
+        "en": "Vanilla Sunrise by Forever 21 — a amber fragrance with a distinctive character."
+      },
+      "brandId": "forever-21",
+      "categoryId": "amber",
+      "price": 5200,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 24,
+      "images": [
+        "https://cdn.fragella.com/images/vanilla-sunrise.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Bergamot"
+        ],
+        "heart": [
+          "Woody Notes",
+          "Violet"
+        ],
+        "base": [
+          "Tobacco",
+          "Vanilla",
+          "Guaiac Wood",
+          "Musk"
+        ]
+      },
+      "family": {
+        "ar": "عنبري",
+        "en": "Amber"
+      },
+      "accent": "#5A3E2B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 286
+    },
+    {
+      "id": "Jupilo-Wine-Vanilla",
+      "slug": "jupilo-wine-vanilla",
+      "name": {
+        "ar": "Jupilo Wine Vanilla",
+        "en": "Jupilo Wine Vanilla"
+      },
+      "description": {
+        "ar": "Jupilo Wine Vanilla من Jupilo — زهري بنوتات مميزة.",
+        "en": "Jupilo Wine Vanilla by Jupilo — a floral fragrance with a distinctive character."
+      },
+      "brandId": "jupilo",
+      "categoryId": "floral",
+      "price": 3800,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 20,
+      "images": [
+        "https://cdn.fragella.com/images/jupilo-wine-vanilla.jpg"
+      ],
+      "gender": "men",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Pear",
+          "Black Currant",
+          "Bergamot"
+        ],
+        "heart": [
+          "Violet",
+          "Jasmine",
+          "Narcissus"
+        ],
+        "base": [
+          "Vanilla",
+          "Cedarwood",
+          "White Musk",
+          "Tonka Bean"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#3B342C",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4.1,
+      "reviewsCount": 58
+    },
+    {
+      "id": "Dior-Vanilla-Diorama",
+      "slug": "dior-vanilla-diorama",
+      "name": {
+        "ar": "Dior Vanilla Diorama",
+        "en": "Dior Vanilla Diorama"
+      },
+      "description": {
+        "ar": "Dior Vanilla Diorama من Dior — منعش بنوتات مميزة.",
+        "en": "Dior Vanilla Diorama by Dior — a fresh fragrance with a distinctive character."
+      },
+      "brandId": "dior",
+      "categoryId": "fresh",
+      "price": 2750,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 17,
+      "images": [
+        "https://cdn.fragella.com/images/dior-vanilla-diorama.jpg"
+      ],
+      "gender": "men",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Orange",
+          "Pink Pepper",
+          "Lemon"
+        ],
+        "heart": [
+          "Rum",
+          "Cacao",
+          "Cardamom"
+        ],
+        "base": [
+          "Bourbon Vanilla",
+          "Sandalwood",
+          "Patchouli"
+        ]
+      },
+      "family": {
+        "ar": "منعش",
+        "en": "Fresh"
+      },
+      "accent": "#7C8AA0",
+      "isFeatured": false,
+      "isNew": true,
+      "rating": 4.1,
+      "reviewsCount": 167
+    },
+    {
+      "id": "Agonist-Vanilla-Marble",
+      "slug": "agonist-vanilla-marble",
+      "name": {
+        "ar": "Agonist Vanilla Marble",
+        "en": "Agonist Vanilla Marble"
+      },
+      "description": {
+        "ar": "Agonist Vanilla Marble من Agonist — زهري بنوتات مميزة.",
+        "en": "Agonist Vanilla Marble by Agonist — a floral fragrance with a distinctive character."
+      },
+      "brandId": "agonist",
+      "categoryId": "floral",
+      "price": 5100,
+      "salePrice": 4100,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 0,
+      "images": [
+        "https://cdn.fragella.com/images/agonist-vanilla-marble.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Vanilla",
+          "Tiare Flower",
+          "Almond"
+        ],
+        "heart": [
+          "Fig",
+          "Orchid",
+          "Amber",
+          "Patchouli"
+        ],
+        "base": [
+          "Vanilla",
+          "Tonka Bean",
+          "Siam Benzoin",
+          "Sandalwood"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#6B4A2E",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.9,
+      "reviewsCount": 184
+    },
+    {
+      "id": "Mancera-Velvet-Vanilla",
+      "slug": "mancera-velvet-vanilla",
+      "name": {
+        "ar": "Mancera Velvet Vanilla",
+        "en": "Mancera Velvet Vanilla"
+      },
+      "description": {
+        "ar": "Mancera Velvet Vanilla من Mancera — زهري بنوتات مميزة.",
+        "en": "Mancera Velvet Vanilla by Mancera — a floral fragrance with a distinctive character."
+      },
+      "brandId": "mancera",
+      "categoryId": "floral",
+      "price": 1550,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 15,
+      "images": [
+        "https://cdn.fragella.com/images/mancera-velvet-vanilla.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Pear",
+          "Angelica",
+          "Black Currant",
+          "Pink Pepper",
+          "Mandarin Orange"
+        ],
+        "heart": [
+          "Tuberose",
+          "Jasmine",
+          "Neroli",
+          "Rose"
+        ],
+        "base": [
+          "Vanilla",
+          "White Musk"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#B57B6E",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 53
+    },
+    {
+      "id": "Jasmine-Princess",
+      "slug": "jasmine-princess",
+      "name": {
+        "ar": "Jasmine Princess",
+        "en": "Jasmine Princess"
+      },
+      "description": {
+        "ar": "Jasmine Princess من Disney — زهري بنوتات مميزة.",
+        "en": "Jasmine Princess by Disney — a floral fragrance with a distinctive character."
+      },
+      "brandId": "disney",
+      "categoryId": "floral",
+      "price": 1800,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 28,
+      "images": [
+        "https://cdn.fragella.com/images/jasmine-princess.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDT",
+      "notes": {
+        "top": [
+          "Red Apple",
+          "Red Currant"
+        ],
+        "heart": [
+          "Freesia",
+          "Jasmine"
+        ],
+        "base": [
+          "Vanilla Orchid",
+          "White Musk",
+          "White Woods"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#9A6A8B",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.9,
+      "reviewsCount": 38
+    },
+    {
+      "id": "Demeter-Jasmine",
+      "slug": "demeter-jasmine",
+      "name": {
+        "ar": "Demeter Jasmine",
+        "en": "Demeter Jasmine"
+      },
+      "description": {
+        "ar": "Demeter Jasmine من Demeter — زهري بنوتات مميزة.",
+        "en": "Demeter Jasmine by Demeter — a floral fragrance with a distinctive character."
+      },
+      "brandId": "demeter",
+      "categoryId": "floral",
+      "price": 3350,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 17,
+      "images": [
+        "https://cdn.fragella.com/images/demeter-jasmine.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "jasmine"
+        ],
+        "heart": [
+          "jasmine"
+        ],
+        "base": [
+          "jasmine"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#7C8AA0",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.8,
+      "reviewsCount": 279
+    },
+    {
+      "id": "Yardley-Imperial-Jasmine",
+      "slug": "yardley-imperial-jasmine",
+      "name": {
+        "ar": "Yardley Imperial Jasmine",
+        "en": "Yardley Imperial Jasmine"
+      },
+      "description": {
+        "ar": "Yardley Imperial Jasmine من Yardley — زهري بنوتات مميزة.",
+        "en": "Yardley Imperial Jasmine by Yardley — a floral fragrance with a distinctive character."
+      },
+      "brandId": "yardley",
+      "categoryId": "floral",
+      "price": 3750,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 0,
+      "images": [
+        "https://cdn.fragella.com/images/yardley-imperial-jasmine.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Galbanum",
+          "Peach",
+          "Bergamot"
+        ],
+        "heart": [
+          "Rose",
+          "Jasmine",
+          "Ylang-Ylang",
+          "Orris Root"
+        ],
+        "base": [
+          "Moss",
+          "Patchouli",
+          "Sandalwood"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#4A3320",
+      "isFeatured": true,
+      "isNew": true,
+      "rating": 4.7,
+      "reviewsCount": 237
+    },
+    {
+      "id": "Mancera-Roses-Jasmine",
+      "slug": "mancera-roses-jasmine",
+      "name": {
+        "ar": "Mancera Roses Jasmine",
+        "en": "Mancera Roses Jasmine"
+      },
+      "description": {
+        "ar": "Mancera Roses Jasmine من Mancera — زهري بنوتات مميزة.",
+        "en": "Mancera Roses Jasmine by Mancera — a floral fragrance with a distinctive character."
+      },
+      "brandId": "mancera",
+      "categoryId": "floral",
+      "price": 5850,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 25,
+      "images": [
+        "https://cdn.fragella.com/images/mancera-roses-jasmine.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Pear",
+          "Grass",
+          "Lemon",
+          "Mandarin Orange"
+        ],
+        "heart": [
+          "Jasmine",
+          "Rose",
+          "Orange Blossom",
+          "Patchouli"
+        ],
+        "base": [
+          "White Musk",
+          "Oakmoss",
+          "Cedar"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#3E5C57",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.7,
+      "reviewsCount": 119
+    },
+    {
+      "id": "Solinotes-Jasmine-Tree",
+      "slug": "solinotes-jasmine-tree",
+      "name": {
+        "ar": "Solinotes Jasmine Tree",
+        "en": "Solinotes Jasmine Tree"
+      },
+      "description": {
+        "ar": "Solinotes Jasmine Tree من Solinotes — زهري بنوتات مميزة.",
+        "en": "Solinotes Jasmine Tree by Solinotes — a floral fragrance with a distinctive character."
+      },
+      "brandId": "solinotes",
+      "categoryId": "floral",
+      "price": 3600,
+      "salePrice": 2900,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 6,
+      "images": [
+        "https://cdn.fragella.com/images/solinotes-jasmine-tree.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "White Flowers",
+          "Bergamot",
+          "Spicy Notes"
+        ],
+        "heart": [
+          "Jasmine Sambac",
+          "Lily-of-the-Valley",
+          "Freesia"
+        ],
+        "base": [
+          "Musk",
+          "Cedar",
+          "Amber"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#6B4A2E",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.7,
+      "reviewsCount": 184
+    },
+    {
+      "id": "Jordache-Jasmine-Nights",
+      "slug": "jordache-jasmine-nights",
+      "name": {
+        "ar": "Jordache Jasmine Nights",
+        "en": "Jordache Jasmine Nights"
+      },
+      "description": {
+        "ar": "Jordache Jasmine Nights من Jordache — زهري بنوتات مميزة.",
+        "en": "Jordache Jasmine Nights by Jordache — a floral fragrance with a distinctive character."
+      },
+      "brandId": "jordache",
+      "categoryId": "floral",
+      "price": 2750,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 11,
+      "images": [
+        "https://cdn.fragella.com/images/jordache-jasmine-nights.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "citruses",
+          "plum",
+          "raspberry"
+        ],
+        "heart": [
+          "freesia",
+          "jasmine"
+        ],
+        "base": [
+          "vanilla",
+          "woody notes"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#B57B6E",
+      "isFeatured": false,
+      "isNew": true,
+      "rating": 4,
+      "reviewsCount": 77
+    },
+    {
+      "id": "Nasamat-French-Jasmine",
+      "slug": "nasamat-french-jasmine",
+      "name": {
+        "ar": "Nasamat French Jasmine",
+        "en": "Nasamat French Jasmine"
+      },
+      "description": {
+        "ar": "Nasamat French Jasmine من Nasamat — زهري بنوتات مميزة.",
+        "en": "Nasamat French Jasmine by Nasamat — a floral fragrance with a distinctive character."
+      },
+      "brandId": "nasamat",
+      "categoryId": "floral",
+      "price": 5750,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 15,
+      "images": [
+        "https://cdn.fragella.com/images/nasamat-french-jasmine.jpg"
+      ],
+      "gender": "unisex",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Orange Blossom"
+        ],
+        "heart": [
+          "Carnation",
+          "Tuberose",
+          "Jasmine",
+          "Rose"
+        ],
+        "base": [
+          "Woody Notes",
+          "Amber",
+          "Musk"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#B57B6E",
+      "isFeatured": false,
+      "isNew": true,
+      "rating": 3.9,
+      "reviewsCount": 277
+    },
+    {
+      "id": "Trussardi-Pure-Jasmine",
+      "slug": "trussardi-pure-jasmine",
+      "name": {
+        "ar": "Trussardi Pure Jasmine",
+        "en": "Trussardi Pure Jasmine"
+      },
+      "description": {
+        "ar": "Trussardi Pure Jasmine من Trussardi — زهري بنوتات مميزة.",
+        "en": "Trussardi Pure Jasmine by Trussardi — a floral fragrance with a distinctive character."
+      },
+      "brandId": "trussardi",
+      "categoryId": "floral",
+      "price": 5850,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 15,
+      "images": [
+        "https://cdn.fragella.com/images/trussardi-pure-jasmine.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Pistachio",
+          "Neroli",
+          "Bergamot"
+        ],
+        "heart": [
+          "Jasmine",
+          "Champaca",
+          "Mugane"
+        ],
+        "base": [
+          "Vanilla",
+          "Sandalwood",
+          "Patchouli"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#4A3320",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.9,
+      "reviewsCount": 109
+    },
+    {
+      "id": "Yardley-Jasmine-Pearl",
+      "slug": "yardley-jasmine-pearl",
+      "name": {
+        "ar": "Yardley Jasmine Pearl",
+        "en": "Yardley Jasmine Pearl"
+      },
+      "description": {
+        "ar": "Yardley Jasmine Pearl من Yardley — زهري بنوتات مميزة.",
+        "en": "Yardley Jasmine Pearl by Yardley — a floral fragrance with a distinctive character."
+      },
+      "brandId": "yardley",
+      "categoryId": "floral",
+      "price": 2100,
+      "salePrice": 1700,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 26,
+      "images": [
+        "https://cdn.fragella.com/images/yardley-jasmine-pearl.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "Honeysuckle",
+          "Bergamot",
+          "Black Pepper"
+        ],
+        "heart": [
+          "Jasmine"
+        ],
+        "base": [
+          "Moss",
+          "Heliotrope",
+          "Musk",
+          "Patchouli"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#6B4A2E",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 3.9,
+      "reviewsCount": 204
+    },
+    {
+      "id": "Zaib-Jasmine-Tea",
+      "slug": "zaib-jasmine-tea",
+      "name": {
+        "ar": "Zaib Jasmine Tea",
+        "en": "Zaib Jasmine Tea"
+      },
+      "description": {
+        "ar": "Zaib Jasmine Tea من Zaib — زهري بنوتات مميزة.",
+        "en": "Zaib Jasmine Tea by Zaib — a floral fragrance with a distinctive character."
+      },
+      "brandId": "zaib",
+      "categoryId": "floral",
+      "price": 4600,
+      "salePrice": 3700,
+      "sizes": [
+        50,
+        100
+      ],
+      "stock": 22,
+      "images": [
+        "https://cdn.fragella.com/images/zaib-jasmine-tea.jpg"
+      ],
+      "gender": "women",
+      "concentration": "EDP",
+      "notes": {
+        "top": [
+          "bergamot",
+          "galbanum",
+          "green notes",
+          "lemon",
+          "mandarin orange"
+        ],
+        "heart": [
+          "labdanum",
+          "orange blossom",
+          "tuberose",
+          "violet leaf",
+          "ylang ylang"
+        ],
+        "base": [
+          "amber",
+          "benzoin",
+          "cedar",
+          "patchouli",
+          "tonka bean"
+        ]
+      },
+      "family": {
+        "ar": "زهري",
+        "en": "Floral"
+      },
+      "accent": "#7E8B6A",
+      "isFeatured": false,
+      "isNew": false,
+      "rating": 4,
+      "reviewsCount": 284
+    }
+  ],
+  "brands": [
+    {
+      "id": "aeropostale",
+      "slug": "aeropostale",
+      "name": {
+        "ar": "Aeropostale",
+        "en": "Aeropostale"
+      },
+      "accent": "#7C8AA0"
+    },
+    {
+      "id": "agonist",
+      "slug": "agonist",
+      "name": {
+        "ar": "Agonist",
+        "en": "Agonist"
+      },
+      "accent": "#6B4A2E"
+    },
+    {
+      "id": "amber-oud",
+      "slug": "amber-oud",
+      "name": {
+        "ar": "Amber Oud",
+        "en": "Amber Oud"
+      },
+      "accent": "#B08D57"
+    },
+    {
+      "id": "amouroud",
+      "slug": "amouroud",
+      "name": {
+        "ar": "Amouroud",
+        "en": "Amouroud"
+      },
+      "accent": "#3B342C"
+    },
+    {
+      "id": "arabian-oud",
+      "slug": "arabian-oud",
+      "name": {
+        "ar": "Arabian Oud",
+        "en": "Arabian Oud"
+      },
+      "accent": "#5A3E2B"
+    },
+    {
+      "id": "arlyn",
+      "slug": "arlyn",
+      "name": {
+        "ar": "Arlyn",
+        "en": "Arlyn"
+      },
+      "accent": "#3B342C"
+    },
+    {
+      "id": "bdk-parfums",
+      "slug": "bdk-parfums",
+      "name": {
+        "ar": "Bdk Parfums",
+        "en": "Bdk Parfums"
+      },
+      "accent": "#5A3E2B"
+    },
+    {
+      "id": "blend-oud",
+      "slug": "blend-oud",
+      "name": {
+        "ar": "Blend Oud",
+        "en": "Blend Oud"
+      },
+      "accent": "#7C8AA0"
+    },
+    {
+      "id": "bohoboco",
+      "slug": "bohoboco",
+      "name": {
+        "ar": "Bohoboco",
+        "en": "Bohoboco"
+      },
+      "accent": "#9C5B3B"
+    },
+    {
+      "id": "candies",
+      "slug": "candies",
+      "name": {
+        "ar": "Candies",
+        "en": "Candies"
+      },
+      "accent": "#8A7E6A"
+    },
+    {
+      "id": "coty",
+      "slug": "coty",
+      "name": {
+        "ar": "Coty",
+        "en": "Coty"
+      },
+      "accent": "#5A3E2B"
+    },
+    {
+      "id": "d-s-durga",
+      "slug": "d-s-durga",
+      "name": {
+        "ar": "D.S. & Durga",
+        "en": "D.S. & Durga"
+      },
+      "accent": "#7C8AA0"
+    },
+    {
+      "id": "dana",
+      "slug": "dana",
+      "name": {
+        "ar": "Dana",
+        "en": "Dana"
+      },
+      "accent": "#5A3E2B"
+    },
+    {
+      "id": "demeter",
+      "slug": "demeter",
+      "name": {
+        "ar": "Demeter",
+        "en": "Demeter"
+      },
+      "accent": "#6B4A2E"
+    },
+    {
+      "id": "dior",
+      "slug": "dior",
+      "name": {
+        "ar": "Dior",
+        "en": "Dior"
+      },
+      "accent": "#7C8AA0"
+    },
+    {
+      "id": "disney",
+      "slug": "disney",
+      "name": {
+        "ar": "Disney",
+        "en": "Disney"
+      },
+      "accent": "#9A6A8B"
+    },
+    {
+      "id": "eila",
+      "slug": "eila",
+      "name": {
+        "ar": "Eila",
+        "en": "Eila"
+      },
+      "accent": "#7E8B6A"
+    },
+    {
+      "id": "ensar-oud",
+      "slug": "ensar-oud",
+      "name": {
+        "ar": "Ensar Oud",
+        "en": "Ensar Oud"
+      },
+      "accent": "#9C5B3B"
+    },
+    {
+      "id": "etro",
+      "slug": "etro",
+      "name": {
+        "ar": "Etro",
+        "en": "Etro"
+      },
+      "accent": "#5A3E2B"
+    },
+    {
+      "id": "fanette",
+      "slug": "fanette",
+      "name": {
+        "ar": "Fanette",
+        "en": "Fanette"
+      },
+      "accent": "#9C5B3B"
+    },
+    {
+      "id": "floris",
+      "slug": "floris",
+      "name": {
+        "ar": "Floris",
+        "en": "Floris"
+      },
+      "accent": "#9A6A8B"
+    },
+    {
+      "id": "forever-21",
+      "slug": "forever-21",
+      "name": {
+        "ar": "Forever 21",
+        "en": "Forever 21"
+      },
+      "accent": "#5A3E2B"
+    },
+    {
+      "id": "golden-rose",
+      "slug": "golden-rose",
+      "name": {
+        "ar": "Golden Rose",
+        "en": "Golden Rose"
+      },
+      "accent": "#3E5C57"
+    },
+    {
+      "id": "henry-rose",
+      "slug": "henry-rose",
+      "name": {
+        "ar": "Henry Rose",
+        "en": "Henry Rose"
+      },
+      "accent": "#4A3320"
+    },
+    {
+      "id": "hollister",
+      "slug": "hollister",
+      "name": {
+        "ar": "Hollister",
+        "en": "Hollister"
+      },
+      "accent": "#3B342C"
+    },
+    {
+      "id": "initio-parfums-prives",
+      "slug": "initio-parfums-prives",
+      "name": {
+        "ar": "Initio Parfums Prives",
+        "en": "Initio Parfums Prives"
+      },
+      "accent": "#5A3E2B"
+    },
+    {
+      "id": "jordache",
+      "slug": "jordache",
+      "name": {
+        "ar": "Jordache",
+        "en": "Jordache"
+      },
+      "accent": "#B57B6E"
+    },
+    {
+      "id": "jovan",
+      "slug": "jovan",
+      "name": {
+        "ar": "Jovan",
+        "en": "Jovan"
+      },
+      "accent": "#3B342C"
+    },
+    {
+      "id": "juliet-rose",
+      "slug": "juliet-rose",
+      "name": {
+        "ar": "Juliet Rose",
+        "en": "Juliet Rose"
+      },
+      "accent": "#9A6A8B"
+    },
+    {
+      "id": "juliette-has-a-gun",
+      "slug": "juliette-has-a-gun",
+      "name": {
+        "ar": "Juliette Has A Gun",
+        "en": "Juliette Has A Gun"
+      },
+      "accent": "#B08D57"
+    },
+    {
+      "id": "jupilo",
+      "slug": "jupilo",
+      "name": {
+        "ar": "Jupilo",
+        "en": "Jupilo"
+      },
+      "accent": "#3B342C"
+    },
+    {
+      "id": "l-erbolario",
+      "slug": "l-erbolario",
+      "name": {
+        "ar": "L'Erbolario",
+        "en": "L'Erbolario"
+      },
+      "accent": "#4A3320"
+    },
+    {
+      "id": "lovery",
+      "slug": "lovery",
+      "name": {
+        "ar": "Lovery",
+        "en": "Lovery"
+      },
+      "accent": "#5A3E2B"
+    },
+    {
+      "id": "majouri",
+      "slug": "majouri",
+      "name": {
+        "ar": "Majouri",
+        "en": "Majouri"
+      },
+      "accent": "#7E8B6A"
+    },
+    {
+      "id": "mancera",
+      "slug": "mancera",
+      "name": {
+        "ar": "Mancera",
+        "en": "Mancera"
+      },
+      "accent": "#B57B6E"
+    },
+    {
+      "id": "molinard",
+      "slug": "molinard",
+      "name": {
+        "ar": "Molinard",
+        "en": "Molinard"
+      },
+      "accent": "#4A3320"
+    },
+    {
+      "id": "montale",
+      "slug": "montale",
+      "name": {
+        "ar": "Montale",
+        "en": "Montale"
+      },
+      "accent": "#7C8AA0"
+    },
+    {
+      "id": "musk",
+      "slug": "musk",
+      "name": {
+        "ar": "Musk",
+        "en": "Musk"
+      },
+      "accent": "#7E8B6A"
+    },
+    {
+      "id": "nasamat",
+      "slug": "nasamat",
+      "name": {
+        "ar": "Nasamat",
+        "en": "Nasamat"
+      },
+      "accent": "#B57B6E"
+    },
+    {
+      "id": "nicole-miller",
+      "slug": "nicole-miller",
+      "name": {
+        "ar": "Nicole Miller",
+        "en": "Nicole Miller"
+      },
+      "accent": "#9A6A8B"
+    },
+    {
+      "id": "oud-elite",
+      "slug": "oud-elite",
+      "name": {
+        "ar": "Oud Elite",
+        "en": "Oud Elite"
+      },
+      "accent": "#9C5B3B"
+    },
+    {
+      "id": "pacifica",
+      "slug": "pacifica",
+      "name": {
+        "ar": "Pacifica",
+        "en": "Pacifica"
+      },
+      "accent": "#B57B6E"
+    },
+    {
+      "id": "shiara",
+      "slug": "shiara",
+      "name": {
+        "ar": "Shiara",
+        "en": "Shiara"
+      },
+      "accent": "#7C8AA0"
+    },
+    {
+      "id": "snif",
+      "slug": "snif",
+      "name": {
+        "ar": "Snif",
+        "en": "Snif"
+      },
+      "accent": "#9C5B3B"
+    },
+    {
+      "id": "solinotes",
+      "slug": "solinotes",
+      "name": {
+        "ar": "Solinotes",
+        "en": "Solinotes"
+      },
+      "accent": "#5A3E2B"
+    },
+    {
+      "id": "st-rose",
+      "slug": "st-rose",
+      "name": {
+        "ar": "ST. Rose",
+        "en": "ST. Rose"
+      },
+      "accent": "#8A7E6A"
+    },
+    {
+      "id": "trussardi",
+      "slug": "trussardi",
+      "name": {
+        "ar": "Trussardi",
+        "en": "Trussardi"
+      },
+      "accent": "#4A3320"
+    },
+    {
+      "id": "vilhelm-parfumerie",
+      "slug": "vilhelm-parfumerie",
+      "name": {
+        "ar": "Vilhelm Parfumerie",
+        "en": "Vilhelm Parfumerie"
+      },
+      "accent": "#3B342C"
+    },
+    {
+      "id": "yardley",
+      "slug": "yardley",
+      "name": {
+        "ar": "Yardley",
+        "en": "Yardley"
+      },
+      "accent": "#5A3E2B"
+    },
+    {
+      "id": "zaib",
+      "slug": "zaib",
+      "name": {
+        "ar": "Zaib",
+        "en": "Zaib"
+      },
+      "accent": "#7E8B6A"
+    }
+  ]
+}
